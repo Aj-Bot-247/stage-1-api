@@ -14,4 +14,4 @@ A simple Node.js/Express API built for Stage 1 of the DevOps track.
 3. Run `node index.js` to start the server on port 3000.
 
 ## Live URL
-*(Will update with VPS IP address after deployment)*
+http://209.97.189.241
