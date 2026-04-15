@@ -19,7 +19,7 @@ app.get('/health', (req, res) => {
 // Endpoint 3: Me (Update with your actual email and github link!)
 app.get('/me', (req, res) => {
     res.status(200).json({
-        "name": "Anjorin",
+        "name": "Ajibola Anjorin",
         "email": "ajibolajr7@gmail.com",
         "github": "https://github.com/Aj-Bot-247"
     });
